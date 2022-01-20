@@ -3,5 +3,6 @@
 * [taj-l](https://github.com/sinisa632/taj-l/wiki)
 * [taj-m](https://github.com/sinisa632/taj-m/wiki)
 * [taj-n](https://github.com/sinisa632/taj-n/wiki)
+* [taj-r](https://github.com/sinisa632/taj-r/wiki)
 * [taj-s](https://github.com/sinisa632/taj-s/wiki)
 * [taj-t](https://github.com/sinisa632/taj-t/wiki)
