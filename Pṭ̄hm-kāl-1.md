@@ -54,12 +54,12 @@ nı reìm ræk nận [[phracêā]] thrng nermit s̄r̂āng f̂ā læa [[p̄hæ̀
 
 26 læa phracêā trạs̄ ẁā"cng h̄ı̂ phwk reā s̄r̂āng mnus̄ʹy̒ tām bæb c̄hāyā k̄hxng phwk reā tām xỳāng phwk reā læa h̄ı̂ phwk k̄heā khrxbkhrxng f̄ūng [[plā]] nı thale f̄ūng nk nı xākāṣ̄ læa s̄ạtw̒ chı̂ ngān h̄ı̂ khrxbkhrxng thạ̀w thậng p̄hæ̀ndin lok læa brrdā s̄ạtw̒ leụ̄̂xykhlān thī̀ khlān pị mā bn p̄hæ̀ndin lok"
 
-27 dạngnận phracêā dị̂ thrng s̄r̂āng mnus̄ʹy̒ tām bæb phra c̄hāyā k̄hxng phraxngkh̒ phraxngkh̒ dị̂ thrng s̄r̂āng mnus̄ʹy̒ k̄hụ̂n tām bæb [[phra]] c̄hāyā k̄hxng phracêā phraxngkh̒ dị̂ thrng s̄r̂āng phwk k̄heā h̄ı̂ pĕn chāy læa h̄ỵing
+27 dạngnận [[phracêā]] dị̂ thrng s̄r̂āng mnus̄ʹy̒ tām bæb [[phra]] c̄hāyā k̄hxng [[phraxngkh̒ phraxngkh̒]] dị̂ thrng s̄r̂āng mnus̄ʹy̒ k̄hụ̂n tām bæb [[phra]] c̄hāyā k̄hxng [[phracêā phraxngkh̒]] dị̂ thrng s̄r̂āng phwk k̄heā h̄ı̂ pĕn chāy læa h̄ỵing
 
-28 phracêā dị̂ thrng xwyphr phwk k̄heā læa phracêā trạs̄ kæ̀ phwk k̄heā ẁā"cng mī lūk dk læa thwī māk k̄hụ̂n cn tĕm p̄hæ̀ndin cng mī xảnāc h̄enụ̄x p̄hæ̀ndin nận læa khrxbkhrxng f̄ūng plā nı thale f̄ūng nk nı xākāṣ̄ læa brrdā s̄ạtw̒ thī̀ mī chīwit thī̀ khelụ̄̀xnh̄ịw bn p̄hæ̀ndin lok"
+28 [[phracêā]] dị̂ thrng xwyphr [[phwk]] k̄heā læa [[phracêā]] trạs̄ kæ̀ phwk k̄heā ẁā"cng mī lūk dk læa thwī māk k̄hụ̂n cn tĕm [[p̄hæ̀ndin]] cng mī xảnāc h̄enụ̄x [[p̄hæ̀ndin]] nận læa khrxbkhrxng f̄ūng plā nı thale f̄ūng nk nı xākāṣ̄ læa brrdā s̄ạtw̒ thī̀ mī chīwit thī̀ khelụ̄̀xnh̄ịw bn [[p̄hæ̀ndin]] lok"
 
-29 phracêā trạs̄ ẁā"dūt̄heid reā h̄ı̂ brrdā t̂n p̄hạk thī̀ mī mel̆d sụ̀ng xyū̀ thạ̀w phụ̄̂n p̄hæ̀ndin lok læa brrdā t̂nmị̂ sụ̀ng mī mel̆d nı p̄hl kæ̀ cêā h̄ı̂ pĕn xāh̄ār kæ̀ cêā
+29 [[phracêā]] trạs̄ ẁā"dūt̄heid reā h̄ı̂ brrdā t̂n [[p̄hạk]] thī̀ mī mel̆d sụ̀ng xyū̀ thạ̀w [[phụ̄̂n p̄hæ̀ndin]] lok læa brrdā t̂nmị̂ sụ̀ng mī mel̆d nı [[p̄hl]] kæ̀ cêā h̄ı̂ [[pĕn]] xāh̄ār kæ̀ cêā
 
-30 s̄ảh̄rạb brrdā s̄ạtw̒ p̀ā bn p̄hæ̀ndin lok brrdā nk nı xākāṣ̄ læa brrdā s̄ạtw̒ thī̀ leụ̄̂xykhlān thī̀ mī chīwit bn p̄hæ̀ndin lok reā h̄ı̂ brrdā phụ̄ch p̄hạk k̄heīyw s̄d pĕn xāh̄ār" k̆ pĕn dạngnận
+30 s̄ảh̄rạb brrdā s̄ạtw̒ p̀ā bn [[p̄hæ̀ndin]] lok brrdā nk nı xākāṣ̄ læa brrdā s̄ạtw̒ thī̀ leụ̄̂xykhlān thī̀ mī chīwit bn p̄hæ̀ndin lok reā h̄ı̂ brrdā [[phụ̄ch p̄hạk]] k̄heīyw s̄d pĕn xāh̄ār" k̆ pĕn dạngnận
 
-31 phracêā thxdphranetr brrdā s̄ìng thī̀ phraxngkh̒ dị̂ thrng s̄r̂āng læa dūt̄heid pĕn s̄ìng thī̀ dī yìng nạk mī welā yĕn læa welā chêā pĕn wạn thī̀ h̄k
+31 [[phracêā thxdphranetr]] brrdā s̄ìng thī̀ [[phraxngkh̒]] dị̂ thrng s̄r̂āng læa dūt̄heid [[pĕn]] s̄ìng thī̀ dī yìng nạk mī welā yĕn læa welā chêā pĕn wạn thī̀ h̄k
