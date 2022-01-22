@@ -1,4 +1,4 @@
-[link](Pṭ̄hm kāl 2)
+[[link|Pṭ̄hm kāl 2]]
 
 Bth 1
 
