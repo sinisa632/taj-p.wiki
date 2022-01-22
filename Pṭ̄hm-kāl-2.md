@@ -1,4 +1,6 @@
-Bth 2
+[[link|Pṭ̄hm kāl 3]]
+
+[[Bth 2|Pṭ̄hm kāl 1]]
 
 dạngnī̂ f̂ā læa [[p̄hæ̀ndin]] lok læa brrdā briwār k̆ t̄hūk s̄r̂āng k̄hụ̂n h̄ı̂ s̄ảrĕc [[00032]]
 
