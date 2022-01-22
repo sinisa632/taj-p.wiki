@@ -1,3 +1,5 @@
+[[link|Pṭ̄hm kāl 2]]
+
 Bth 3
 
 ngū nận pĕn s̄ạtw̒ thī̀ c̄hlād kẁā brrdā s̄ạtw̒ nı thùng nā sụ̀ng phra ye ḥo wāh̄̒ phracêā dị̂ thrng s̄r̂āng wị̂ mạn kl̀āw kæ̀ h̄ỵing nận ẁā"cring h̄rụ̄x thī̀ phracêā trạs̄ ẁā `cêā xỳā kin p̄hl cāk t̂nmị̂ thuk chnid nı s̄wn nī̂'"
